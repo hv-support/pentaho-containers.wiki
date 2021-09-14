@@ -106,7 +106,7 @@ Its main purpose is change default image entry point and adapt it to be GCP read
 3. Adapt both, **Dockerfile **and **entrypoint/docker-entrypoint.sh** based on your requirements
 4. Using docker command, build your newly created image. Example of build command:
 
-`docker build -f ./Dockerfile --build-arg "PENTAHO_CLIENT_BASE_TAG=9.1.0.8" -t pentaho/ pentaho/pdi-client-gcp:9.1.0.8 .`
+`docker build -f ./Dockerfile --build-arg "PENTAHO_CLIENT_BASE_TAG=9.1.0.8" -t pentaho/pdi-client-gcp:9.1.0.8 .`
 
 ### Make your image available. Publish to container registry
 Once you have your image(s) built. Is time to make it available in corresponding container registry. As this guide is based on GKE, next steps are focus on make images available in GCR (Google Container registry). You can adapt it to your own container registry:
